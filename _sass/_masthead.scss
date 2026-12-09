@@ -4,8 +4,8 @@
 
 .masthead {
   position: fixed;
-  background: white;
-  border-bottom: 1px solid $border-color;
+  background: $header-background-color;
+  border-bottom: 1px solid darken($header-background-color, 4%);
   height: $masthead-height;
   top: 0;
   width: 100%;
@@ -55,4 +55,20 @@
     padding-right: 2em;
     font-weight: 700;
   }
+}
+
+/* Sandhya-style nav: underline the current page and hovered links */
+.masthead__menu-item a {
+  text-underline-offset: 0.35em;
+  text-decoration-thickness: 1px;
+
+  &:hover,
+  &.is-active {
+    color: $masthead-link-color-hover;
+    text-decoration: underline;
+  }
+}
+
+.masthead__menu-item--lg a:hover {
+  text-decoration: none;
 }

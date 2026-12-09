@@ -282,7 +282,7 @@
 }
 
 .archive .list__item .archive__item-title a {
-  color: #2b2f33;
+  color: $heading-color;
   text-decoration: none;
   transition: color 0.15s ease;
 }
@@ -297,18 +297,11 @@
   text-decoration: none;
 }
 
-/* projects get a larger, bolder title */
-.archive .list__item .archive__item--project .archive__item-title {
-  font-size: 1.2rem;
-  font-weight: 700;
-  margin-bottom: 0.25em;
-}
-
 /* description block is indented under the title */
 .archive .list__item .archive__item-body {
   margin-left: 0.15em;
   padding-left: 0.9em;
-  border-left: 2px solid #e3e6e8;
+  border-left: 2px solid $border-color;
 }
 
 .archive .list__item .archive__item-body p {
@@ -322,7 +315,7 @@
 }
 
 .archive .list__item .archive__item-meta {
-  color: #5f666b;
+  color: $meta-color;
 }
 
 .archive .list__item .archive__item-date {
@@ -346,10 +339,6 @@
   display: none;
 }
 
-.archive .list__item .archive__item--project .archive__item-excerpt {
-  font-size: 1.05em;
-}
-
 /* section headings on the publications page */
 .archive > h2 {
   margin: 2em 0 0.4em;
@@ -363,7 +352,7 @@
 .archive > h2 + hr {
   margin: 0 0 1.2em;
   border: 0;
-  border-top: 1px solid #e3e6e8;
+  border-top: 1px solid $border-color;
 }
 
 .archive > .page__title {
@@ -371,6 +360,6 @@
   padding-bottom: 0.35em;
   font-size: 1.5rem;
   font-weight: 700;
-  color: #2b2f33;
-  border-bottom: 1px solid #e3e6e8;
+  color: $heading-color;
+  border-bottom: 1px solid $border-color;
 }
