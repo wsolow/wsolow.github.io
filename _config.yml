@@ -89,6 +89,17 @@ publication_category:
   arxiv:
     title: 'ArXiv Papers'
 
+# Project categories - the order here is the order they appear on the Projects page.
+# Set `category:` in a project's front matter to one of these keys.
+# Projects with no category are listed under Miscellaneous.
+project_category:
+  robotics:
+    title: 'Robotics'
+  agriculture:
+    title: 'AI for Agriculture'
+  misc:
+    title: 'Miscellaneous'
+
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)

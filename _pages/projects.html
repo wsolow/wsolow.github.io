@@ -7,10 +7,34 @@ author_profile: true
 
 {% include base_path %}
 
-{% assign sorted_projects = site.projects | sort: 'date' | reverse %}
+{% comment %}
+  Projects are grouped by the categories in _config.yml (project_category),
+  then sorted newest-first within each category. Projects without a category
+  (or with an unknown one) are shown under the "misc" category.
+{% endcomment %}
 
-
-{% for post in sorted_projects %}
-  {% include archive-single.html kind="project" %}
+{% assign known_categories = "" | split: "" %}
+{% for category in site.project_category %}
+  {% assign known_categories = known_categories | push: category[0] %}
 {% endfor %}
 
+{% for category in site.project_category %}
+  {% assign category_projects = site.projects | where: "category", category[0] %}
+  {% if category[0] == "misc" %}
+    {% assign uncategorized = "" | split: "" %}
+    {% for project in site.projects %}
+      {% unless known_categories contains project.category %}
+        {% assign uncategorized = uncategorized | push: project %}
+      {% endunless %}
+    {% endfor %}
+    {% assign category_projects = category_projects | concat: uncategorized %}
+  {% endif %}
+
+  {% if category_projects.size > 0 %}
+    <h2>{{ category[1].title }}</h2><hr />
+    {% assign sorted_projects = category_projects | sort: "date" | reverse %}
+    {% for post in sorted_projects %}
+      {% include archive-single.html kind="project" %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
