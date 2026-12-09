@@ -263,3 +263,114 @@
     }
   }
 }
+
+
+/*
+   Polished list entries (publications, talks, teaching, projects)
+   ========================================================================== */
+
+.archive .list__item {
+  margin-bottom: 1.6em;
+}
+
+.archive .list__item .archive__item-title {
+  margin: 0 0 0.3em;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+}
+
+.archive .list__item .archive__item-title a {
+  color: #2b2f33;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.archive .list__item .archive__item-title a:hover {
+  color: $link-color;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.archive .list__item .archive__item:hover .archive__item-title {
+  text-decoration: none;
+}
+
+/* projects get a larger, bolder title */
+.archive .list__item .archive__item--project .archive__item-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.25em;
+}
+
+/* description block is indented under the title */
+.archive .list__item .archive__item-body {
+  margin-left: 0.15em;
+  padding-left: 0.9em;
+  border-left: 2px solid #e3e6e8;
+}
+
+.archive .list__item .archive__item-body p {
+  margin: 0 0 0.3em;
+  line-height: 1.55;
+}
+
+.archive .list__item .archive__item-body > :last-child,
+.archive .list__item .archive__item-excerpt > :last-child {
+  margin-bottom: 0;
+}
+
+.archive .list__item .archive__item-meta {
+  color: #5f666b;
+}
+
+.archive .list__item .archive__item-date {
+  font-size: 0.9em;
+  color: $gray;
+}
+
+.archive .list__item .archive__item-date i {
+  margin-right: 0.3em;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+.archive .list__item .archive__item-excerpt {
+  margin: 0;
+  font-size: inherit;
+  color: $text-color;
+}
+
+.archive .list__item .archive__item-excerpt:empty {
+  display: none;
+}
+
+.archive .list__item .archive__item--project .archive__item-excerpt {
+  font-size: 1.05em;
+}
+
+/* section headings on the publications page */
+.archive > h2 {
+  margin: 2em 0 0.4em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $gray;
+}
+
+.archive > h2 + hr {
+  margin: 0 0 1.2em;
+  border: 0;
+  border-top: 1px solid #e3e6e8;
+}
+
+.archive > .page__title {
+  margin-bottom: 0.9em;
+  padding-bottom: 0.35em;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2b2f33;
+  border-bottom: 1px solid #e3e6e8;
+}
