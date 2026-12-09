@@ -11,7 +11,7 @@ Hi! I am a PhD student at [Oregon State University](https://engineering.oregonst
 
 My research interests lie in sequential decision making problems with real world applications. Broadly, I am to build systems that are safe and reliable and can inform the decisions of end users. I curently work on model calibration and transfer problems and reinforcement learining, motivated by safety-critical applications to decision making problems in agriculture. 
 
-I am also a budding robotist! I recently built robotic system to percieve, localize and manipulate different colored blocks using a Kinova Gen3 7DoF manipulator arm. This system supports real-world hardware evaluation of our lab's evaluation of model learning and preference learning algorithms. 
+I am also a budding roboticist! I recently built robotic system to percieve, localize and manipulate different colored blocks using a Kinova Gen3 7DoF manipulator arm. This system supports real-world hardware evaluation of our lab's evaluation of model learning and preference learning algorithms. 
 
 
 ***
