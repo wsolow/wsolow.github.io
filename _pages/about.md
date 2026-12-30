@@ -9,10 +9,11 @@ redirect_from:
 
 Hi! I am a PhD student at [Oregon State University](https://engineering.oregonstate.edu/EECS) in the [Intelligent and Reliable Autonomous Systems (IRAS)](https://www.sandhyasai.com/group) group, advised by [Dr. Sandhya Saisubramanian](https://www.sandhyasai.com/).
 
-My research interests lie in sequential decision making problems with real world applications. Broadly, I am to build systems that are safe and reliable and can inform the decisions of end users. I curently work on model calibration and transfer problems and reinforcement learining, motivated by safety-critical applications to decision making problems in agriculture. 
+My research interests lie in sequential decision making problems with real world applications. Broadly, I am to build systems that are safe and reliable and can inform the decisions of end users. I currently focus on developing decision support systems in limited data settings with applications to agriculture. 
 
-I am also a budding roboticist! I recently built robotic system to percieve, localize and manipulate different colored blocks using a Kinova Gen3 7DoF manipulator arm. This system supports real-world hardware evaluation of our lab's evaluation of model learning and preference learning algorithms. 
+I also love working with robots! I am interested in working with physical systems that can learn through environment interaction and human demonstrations. I've worked across the full robotics stack to build systems that enable the real-world evaluation of our lab's learning algorithms. 
 
+I'm seeking industry or research internships in Summer 2027 in AI, Agriculture, or Robotics (or the intersection of all three!). 
 
 ***
 
